@@ -1,0 +1,87 @@
+/* Fondo general */
+body {
+  background-color: #111;   /* fondo oscuro */
+  color: #f0f0f0;           /* texto claro */
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Encabezado */
+.hero {
+  background-color: #222;   /* bloque gris oscuro */
+  padding: 2rem;
+  text-align: center;
+}
+.hero h1 {
+  color: #00ffcc;           /* verde neón */
+  text-shadow: 2px 2px 5px black;
+}
+
+/* Menú */
+.menu {
+  background-color: #333;
+  padding: 1rem;
+  text-align: center;
+}
+.menu a {
+  color: #ffcc00;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+.menu a:hover {
+  color: #ff0066;
+  text-decoration: underline;
+}
+
+/* Secciones */
+.info {
+  background-color: #1a1a1a;
+  margin: 2rem auto;
+  padding: 1rem;
+  max-width: 800px;
+  border-radius: 8px;
+}
+.info h2 {
+  color: #00ffe0;
+}
+
+/* Galería */
+.image-section {
+  text-align: center;
+  padding: 2rem;
+  background-color: #222;
+}
+.image-section {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: rgba(255,255,255,0.03);
+  border-top: 2px solid #333;
+  border-bottom: 2px solid #333;
+}
+
+/* Noticias */
+.news-card {
+  background-color: #1a1a1a;
+  border: 1px solid #444;
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 6px;
+}
+.news-card h3 {
+  color: #ffcc00;
+}
+.news-card:hover {
+  background-color: #2a2a2a;
+}
+
+/* Footer */
+footer {
+  background-color: #333;
+  text-align: center;
+  padding: 1rem;
+}
+footer p {
+  color: #1a73e8;
+}
